@@ -22,5 +22,9 @@
       "diamonds": 15000,
       "pinkDiamonds": 0
     }
-  ]
+  ],
+  "rankFilter": {
+    "minVersion": "1.1.7",
+    "sinceUtc": "2026-12-14T00:00:00Z"
+  }
 }
