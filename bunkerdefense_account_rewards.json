@@ -21,6 +21,15 @@
       "rewardId": "bug-za-20261011-01",
       "diamonds": 15000,
       "pinkDiamonds": 0
+    },
+    {
+      "code": "MERRYCHRISTMAS",
+      "rewardId": "pub-xmas-20261216-01",
+      "diamonds": 100000,
+      "pinkDiamonds": 0,
+      "cardTier": "Mythic",
+      "cardCount": 1,
+      "cardPick": "unowned"
     }
   ],
   "rankFilter": {
